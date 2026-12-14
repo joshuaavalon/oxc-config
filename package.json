@@ -31,9 +31,9 @@
     "prebuild": "rimraf ./dist"
   },
   "dependencies": {
-    "oxfmt": "^0.68.0",
-    "oxlint": "^1.83.0",
-    "oxlint-tsgolint": "^7.0.2001"
+    "oxfmt": "^0.82.0",
+    "oxlint": "^1.97.0",
+    "oxlint-tsgolint": "^7.0.2009"
   },
   "devDependencies": {
     "rimraf": "^6.1.3",

@@ -20,7 +20,7 @@ const cfg = defineConfig({
     lineWrappingStyle: "balance",
     preferCodeFences: false,
     separateReturnsFromParam: false,
-    separateTagGroups: false
+    separateTagGroups: false,
   },
   jsxSingleQuote: false,
   objectWrap: "preserve",
@@ -38,34 +38,32 @@ const cfg = defineConfig({
       "value-internal",
       "value-parent",
       "value-sibling",
-      // "side-effect",
       "value-index",
-      // "side-effect-style",
       "type-builtin",
       "type-external",
       "type-internal",
       "type-parent",
       "type-sibling",
       "type-index",
-      "unknown"
+      "unknown",
     ],
     ignoreCase: true,
-    // internalPattern: ["^~/.+", "^@/.+", "^#.+", "^#.*/.*"],
+    internalPattern: ["~/", "@/", "#"],
     newlinesBetween: false,
     order: "asc",
     partitionByComment: false,
     partitionByNewline: false,
-    sortSideEffects: false
+    sortSideEffects: false,
   },
   sortPackageJson: {
-    sortScripts: true
+    sortScripts: true,
   },
   sortTailwindcss: false,
   svelte: false,
   tabWidth: 2,
   trailingComma: "none",
   useTabs: false,
-  vueIndentScriptAndStyle: false
+  vueIndentScriptAndStyle: false,
 });
 
 export default cfg;
