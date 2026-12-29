@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.3](https://github.com/joshuaavalon/oxc-config/compare/v1.5.2...v1.5.3) (2026-12-29)
+
+
+### Bug Fixes
+
+* Update dependencies ([34d8bed](https://github.com/joshuaavalon/oxc-config/commit/34d8bed117962ddaf8b6291848341eee0312c1df))
+
 ## [1.5.2](https://github.com/joshuaavalon/oxc-config/compare/v1.5.1...v1.5.2) (2026-12-14)
 
 
